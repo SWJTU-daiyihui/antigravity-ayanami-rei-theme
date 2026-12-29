@@ -1,0 +1,58 @@
+{
+  // 7号 · 绫波丽 · 黄昏麦野 (Golden Dusk Wheat Meadow & Towering Silhouette)
+  "id": "ayanami-7-wheat-dark",
+  "label": "绫波丽 · 黄昏麦野",
+  "mode": "dark",
+  "seeds": {
+    "background": "#141210",
+    "foreground": "#f2ece4",
+    "primary": "#e8ae68",
+    "primaryForeground": "#171109",
+    "codeForeground": "#f5d7ad",
+    "sidebar": "#100e0c38",
+    "card": "#1d1915a6",
+    "homeGlow": "#e8ae6822",
+    "border": "#e8c4961f",
+    "cardBorder": "#f0cca02b",
+    "link": "#9ec2e6",
+    "success": "#86efac",
+    "warning": "#fbbf24",
+    "error": "#f08075",
+    "sidebarStrong": "#0d0b0952",
+    "cardStrong": "#181511cc",
+    "borderStrong": "#e8c49638",
+    "cardBorderStrong": "#f0cca045"
+  },
+  "syntax": {
+    "comment": "#968a7c",
+    "punctuation": "#afa294",
+    "property": "#e8c396",
+    "deleted": "#f08075",
+    "inserted": "#86efac",
+    "tag": "#f08c7d",
+    "constant": "#f2a394",
+    "number": "#f5c26b",
+    "string": "#b5d69c",
+    "attrName": "#e8bc84",
+    "builtin": "#9ec2e6",
+    "operator": "#c7b6a2",
+    "variable": "#f2ece4",
+    "attrValue": "#cce3b5",
+    "keyword": "#f08c7d",
+    "function": "#f0b875",
+    "className": "#f5d5a8",
+    "regex": "#fcd34d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/rei-wheat-home.webp",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/rei-wheat-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.28
+    }
+  }
+}

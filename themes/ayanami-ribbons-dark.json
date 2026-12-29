@@ -1,0 +1,58 @@
+{
+  // 绫波丽 · 浮带幻境 (Floating Ribbons & Crimson Aquarium Twilight)
+  "id": "ayanami-ribbons-dark",
+  "label": "绫波丽 · 浮带幻境",
+  "mode": "dark",
+  "seeds": {
+    "background": "#100f1a",
+    "foreground": "#eceaf8",
+    "primary": "#a398ff",
+    "primaryForeground": "#0c0a18",
+    "codeForeground": "#d0caff",
+    "sidebar": "#0b0a134d",
+    "card": "#181627d9",
+    "homeGlow": "#a398ff24",
+    "border": "#b5acff1f",
+    "cardBorder": "#c2baff2b",
+    "link": "#a9a0ff",
+    "success": "#5eead4",
+    "warning": "#fbbf24",
+    "error": "#ff6e6c",
+    "sidebarStrong": "#08070f",
+    "cardStrong": "#141222",
+    "borderStrong": "#b5acff38",
+    "cardBorderStrong": "#c2baff45"
+  },
+  "syntax": {
+    "comment": "#7d789c",
+    "punctuation": "#8f8ab0",
+    "property": "#b9b2f5",
+    "deleted": "#ff6e6c",
+    "inserted": "#5eead4",
+    "tag": "#ff7b78",
+    "constant": "#ff9b96",
+    "number": "#ffb870",
+    "string": "#8ce8d8",
+    "attrName": "#b5adff",
+    "builtin": "#7dd3fc",
+    "operator": "#a19bc9",
+    "variable": "#eceaf8",
+    "attrValue": "#99f6e4",
+    "keyword": "#ff7b78",
+    "function": "#a89eff",
+    "className": "#c9c2ff",
+    "regex": "#fcd34d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/rei-ribbons-home.webp",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/rei-ribbons-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.26
+    }
+  }
+}

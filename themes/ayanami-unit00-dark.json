@@ -1,0 +1,58 @@
+{
+  // 绫波丽 · 零号暗夜 (Unit-00 Midnight Hangar & Lunar Ice-Blue)
+  "id": "ayanami-unit00-dark",
+  "label": "绫波丽 · 零号暗夜",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b101b",
+    "foreground": "#e6eef8",
+    "primary": "#7cc0ff",
+    "primaryForeground": "#07111f",
+    "codeForeground": "#b8dcff",
+    "sidebar": "#080c154d",
+    "card": "#121a2bd9",
+    "homeGlow": "#7cc0ff24",
+    "border": "#8ab8f01f",
+    "cardBorder": "#9cc6ff2b",
+    "link": "#7cc4ff",
+    "success": "#4ade80",
+    "warning": "#fbbf24",
+    "error": "#fb5678",
+    "sidebarStrong": "#060911",
+    "cardStrong": "#0f1626",
+    "borderStrong": "#8ab8f038",
+    "cardBorderStrong": "#9cc6ff45"
+  },
+  "syntax": {
+    "comment": "#6e829e",
+    "punctuation": "#879bb8",
+    "property": "#a5c9f5",
+    "deleted": "#fb5678",
+    "inserted": "#4ade80",
+    "tag": "#ff7593",
+    "constant": "#ff94ab",
+    "number": "#ffc46b",
+    "string": "#9be3c2",
+    "attrName": "#93c5fd",
+    "builtin": "#7dd3fc",
+    "operator": "#8fb5de",
+    "variable": "#e2ecf7",
+    "attrValue": "#a7f3d0",
+    "keyword": "#ff6b8b",
+    "function": "#82c7ff",
+    "className": "#b8d9ff",
+    "regex": "#fcd34d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/rei-unit00-home.webp",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/rei-unit00-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.28
+    }
+  }
+}

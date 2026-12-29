@@ -1,0 +1,21 @@
+{
+  "name": "ayanami-rei-theme",
+  "displayName": "绫波丽 · 液态玻璃动态壁纸主题",
+  "description": "绫波丽（Ayanami Rei）Live 2.5D 无缝循环动态壁纸与全界面透明液态玻璃深色主题套件：内含「摩天暮窗」「黄昏麦野」「零号暗夜」「浮带幻境」4 套配色与 1080p 零模糊全屏动态壁纸，支持一键开启全子面板 Apple 液态玻璃折射效果。",
+  "version": "1.2.0",
+  "author": {
+    "name": "SWJTU-daiyihui",
+    "url": "https://github.com/SWJTU-daiyihui"
+  },
+  "homepage": "https://github.com/SWJTU-daiyihui/antigravity-ayanami-rei-theme#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SWJTU-daiyihui/antigravity-ayanami-rei-theme.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我把所有侧边栏的液态玻璃透明度再调高一点",
+    "帮我切换到 7 号黄昏麦野全屏动态壁纸",
+    "帮我微调摩天暮窗主题的代码语法高亮配色"
+  ]
+}

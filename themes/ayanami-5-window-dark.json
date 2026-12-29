@@ -1,0 +1,58 @@
+{
+  // 5号 · 绫波丽 · 摩天暮窗 (Skyscraper Twilight Window & Glass Reflection)
+  "id": "ayanami-5-window-dark",
+  "label": "绫波丽 · 摩天暮窗",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d1219",
+    "foreground": "#e8eef5",
+    "primary": "#8bb8e8",
+    "primaryForeground": "#08101a",
+    "codeForeground": "#c5ddf8",
+    "sidebar": "#0a0e1438",
+    "card": "#141c27a6",
+    "homeGlow": "#8bb8e822",
+    "border": "#9cbce01f",
+    "cardBorder": "#adcbf02b",
+    "link": "#8ec2f5",
+    "success": "#5eead4",
+    "warning": "#fbbf24",
+    "error": "#f27289",
+    "sidebarStrong": "#080c1252",
+    "cardStrong": "#111822cc",
+    "borderStrong": "#9cbce038",
+    "cardBorderStrong": "#adcbf045"
+  },
+  "syntax": {
+    "comment": "#7c8ea6",
+    "punctuation": "#92a4bc",
+    "property": "#b2cef0",
+    "deleted": "#f27289",
+    "inserted": "#5eead4",
+    "tag": "#f4869a",
+    "constant": "#f59eae",
+    "number": "#f5c278",
+    "string": "#9ad9c5",
+    "attrName": "#9ec7f5",
+    "builtin": "#7dd3fc",
+    "operator": "#9ab7d9",
+    "variable": "#e8eef5",
+    "attrValue": "#a7f3d0",
+    "keyword": "#f27289",
+    "function": "#8ec2f5",
+    "className": "#c2dbf8",
+    "regex": "#fcd34d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/rei-window-home.webp",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/rei-window-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.28
+    }
+  }
+}
